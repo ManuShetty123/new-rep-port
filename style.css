@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #0a0a0a;
+    color: #fff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #000;
+    border-bottom: 1px solid #111;
+}
+
+.logo {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00ffcc;
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #00ffcc;
+}
+
+/* Hero */
+.hero {
+    height: 80vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.9)
+    ),
+    url("https://images.unsplash.com/photo-1605902711622-cfb43c4437d1") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text span {
+    color: #00ffcc;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #ccc;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.hero-text button {
+    padding: 15px 35px;
+    font-size: 16px;
+    border: none;
+    background: #00ffcc;
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover {
+    background: #00ccaa;
+}
+
+/* Games Section */
+.games {
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.games h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.game-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #111;
+    padding: 60px 20px;
+    font-size: 20px;
+    border: 1px solid #222;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00ffcc;
+    color: #00ffcc;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #000;
+    color: #666;
+    font-size: 14px;
+}
+
