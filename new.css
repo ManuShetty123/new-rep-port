@@ -1,0 +1,64 @@
+.community-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 20px;
+    background: #0b0b0b;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-box h3 {
+    font-size: 36px;
+    color: #00ffcc;
+}
+
+.stat-box p {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.player-grid {
+    padding: 60px 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.player-card {
+    background: #111;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #222;
+    transition: 0.3s;
+}
+
+.player-card:hover {
+    transform: translateY(-10px);
+    border-color: #00ffcc;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00ffcc, #0066ff);
+}
+
+.player-card h4 {
+    margin-bottom: 5px;
+}
+
+.player-card span {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.player-card p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
